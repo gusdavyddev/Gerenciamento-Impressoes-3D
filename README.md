@@ -27,5 +27,5 @@ Aplicação web completa desenvolvida para a disciplina de **Programação Avan�
 
 1. Clone o repositório e entre na pasta do projeto:
    ```bash
-   git clone [https://github.com/gusdavyddev/Gerenciamento-Impressoes-3D](https://github.com/gusdavyddev/Gerenciamento-Impressoes-3D)
+   git clone [https://github.com/gusdavyddev/Gerenciamento-Impressoes-3D.git](https://github.com/gusdavyddev/Gerenciamento-Impressoes-3D.git)
    cd gerenciamento-impressoes-3d
