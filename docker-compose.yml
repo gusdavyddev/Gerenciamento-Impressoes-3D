@@ -1,0 +1,21 @@
+services:
+  backend:
+    build: ./backend
+    container_name: impressoes3d-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/uploads:/app/uploads
+      - ./backend/dados_db:/app/dados_db
+    environment:
+      - SQLITE_DB_PATH=/app/dados_db/impressoes3d.db
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: impressoes3d-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+    restart: unless-stopped
